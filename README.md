@@ -2,7 +2,7 @@
 
 <h4 align="left">
   I'm a Computer Science student at Western University passionate about <b>full stack development</b>, <b>AI</b>, and <b>data</b>.  
-  Outside of school and coding, I enjoy bouldering indoors (sometimes outdoors..) and video games like Valorant (top 0.1% of players😎).  
+  Outside of school and coding, I enjoy bouldering indoors (sometimes outdoors..) and video games like Valorant (top 0.05% of players😎).  
   Feel free to check out my <a href="https://elvisthai.com" target="_blank" rel="noreferrer">Portfolio</a> and connect with me on <a href="https://www.linkedin.com/in/elvisthai/" target="_blank" rel="noreferrer">LinkedIn</a>!
 </h4>
 
