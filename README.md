@@ -5,9 +5,6 @@
   Outside of school and coding, I enjoy bouldering indoors (sometimes outdoors..) and video games like Valorant (top 0.05% of players😎).  
   Feel free to check out my <a href="https://elvisthai.com" target="_blank" rel="noreferrer">Portfolio</a> and connect with me on <a href="https://www.linkedin.com/in/elvisthai/" target="_blank" rel="noreferrer">LinkedIn</a>!
 </h4>
-
-<h2 align="left">🧠 Languages & Technologies</h2>
-
 <h3 align="left">Languages</h3>
 <p align="left">
   <a href="https://www.python.org" target="_blank" rel="noreferrer">
