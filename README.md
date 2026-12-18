@@ -1,4 +1,4 @@
-<h1>Hi, I'm Elvis! 👋</h1>
+<h1>Hi, I'm Elvis!</h1>
 
 <h4 align="left">
   I'm a Computer Science student at Western University passionate about <b>full stack development</b>, <b>AI</b>, and <b>data</b>.  
